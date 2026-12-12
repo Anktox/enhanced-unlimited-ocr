@@ -30,18 +30,20 @@ Unlike basic OCR tools that dump messy plain text, **Enhanced Unlimited OCR** co
 
 ## Installation
 
+### Option 1: One-Click Setup (Recommended)
+
+1. Download or clone this repository:
+   ```powershell
+   git clone https://github.com/<your-username>/enhanced-unlimited-ocr.git
+   cd enhanced-unlimited-ocr
+   ```
+2. Double-click **`setup.bat`** — it automatically creates `.venv`, installs PyTorch with CUDA, and installs all dependencies from `requirements.txt`.
+
+### Option 2: Manual Setup (with `uv`)
+
 ```powershell
-# 1. Clone this repository
-git clone https://github.com/<your-username>/enhanced-unlimited-ocr.git
-cd enhanced-unlimited-ocr
-
-# 2. Create a Python 3.10 virtual environment (using uv or python -m venv)
 uv venv .venv --python 3.10
-
-# 3. Install PyTorch with CUDA
 uv pip install torch==2.13.0 torchvision --index-url https://download.pytorch.org/whl/cu130
-
-# 4. Install dependencies
 uv pip install -r requirements.txt
 ```
 
@@ -81,6 +83,7 @@ Double-click **`Snip OCR.vbs`** (no CMD window flash) or run `.\snip.bat`:
 
 ## Project Structure
 
+- `setup.bat` — One-click Windows installer (creates `.venv`, installs PyTorch CUDA + dependencies)
 - `snip_ocr.py` — Windows Snip-to-OCR desktop app (`Win+Shift+O`, clipboard watcher, drag & drop, 3-tab viewer)
 - `Snip OCR.vbs` / `snip.bat` — Silent & terminal launchers for the desktop app
 - `ocr_engine.py` — Shared CUDA engine with lazy loading, VRAM unload, and Markdown post-processing
