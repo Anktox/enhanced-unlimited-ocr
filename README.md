@@ -34,7 +34,7 @@ Unlike basic OCR tools that dump messy plain text, **Enhanced Unlimited OCR** co
 
 1. Download or clone this repository:
    ```powershell
-   git clone https://github.com/<your-username>/enhanced-unlimited-ocr.git
+   git clone https://github.com/Anktox/enhanced-unlimited-ocr.git
    cd enhanced-unlimited-ocr
    ```
 2. Double-click **`setup.bat`** — it automatically creates `.venv`, installs PyTorch with CUDA, and installs all dependencies from `requirements.txt`.
